@@ -1,0 +1,23 @@
+# Core numerical + ML
+numpy
+torch
+
+# Embeddings
+sentence-transformers
+
+# Vector database
+faiss-cpu
+
+# PDF processing
+PyMuPDF
+
+# OCR for scanned PDFs
+pytesseract
+Pillow
+
+# Summarization (transformers)
+transformers
+
+# Optional: Backend (future)
+fastapi
+uvicorn
